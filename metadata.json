@@ -1,0 +1,6 @@
+{
+  "name": "AI Applications In Pandemic Management",
+  "description": "Group 5 mini project exploring AI and Machine Learning algorithms for predictive outbreak tracking, automated symptom screening, smart hospital resource allocation, and SDG 11 disaster-resilient smart cities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
